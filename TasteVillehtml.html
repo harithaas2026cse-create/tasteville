@@ -1,0 +1,78 @@
+<!DOCTYPE html><html>
+<head>
+<title>TasteVille</title>
+</head>
+<body>
+<header>
+<h1>Welcome to TasteVille</h1>
+<p>Delicious Food, Happy Moments!</p>
+</header>
+<h2>Our Food Menu</h2>
+<table>
+<tr>
+<th>S.No</th>
+<th>Food Image</th>
+<th>Food Item</th>
+<th>Category</th>
+<th>Price</th>
+</tr>
+<tr>
+<td>1</td>
+<td><img class="food-img" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=300" alt="Veg Burger"></td>
+<td>Veg Burger</td>
+<td>Fast Food</td>
+<td>₹80</td>
+</tr>
+<tr>
+<td>2</td>
+<td><img class="food-img" src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=300" alt="Pizza"></td>
+<td>Pizza</td>
+<td>Italian</td>
+<td>₹150</td>
+</tr>
+<tr>
+<td>3</td>
+<td><img class="food-img" src="https://images.unsplash.com/photo-1630383249896-424e482df921?w=300" alt="Masala Dosa"></td>
+<td>Masala Dosa</td>
+<td>South Indian</td>
+<td>₹60</td>
+</tr>
+<tr>
+<td>4</td>
+<td><img class="food-img" src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=300" alt="Fried Rice"></td>
+<td>Veg Fried Rice</td>
+<td>Chinese</td>
+<td>₹100</td>
+</tr>
+<tr>
+<td>5</td>
+<td><img class="food-img" src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=300" alt="Ice Cream"></td>
+<td>Chocolate Ice Cream</td>
+<td>Dessert</td>
+<td>₹50</td>
+</tr>
+</table>
+<h2>Customer Feedback Form</h2>
+<form id="feedbackForm">
+<label>Customer Name:</label>
+<input type="text" id="name" placeholder="Enter your name">
+<label>Email:</label>
+<input type="email" id="email" placeholder="Enter your email">
+<label>Food Rating:</label>
+<select id="rating">
+<option value="">Select Rating</option>
+<option value="Excellent">Excellent</option>
+<option value="Good">Good</option>
+<option value="Average">Average</option>
+<option value="Poor">Poor</option>
+</select>
+<label>Your Feedback:</label>
+<textarea id="message" placeholder="Write your feedback" rows="4"></textarea>
+<button type="submit">Submit Feedback</button>
+</form>
+<h2>Customer Reviews</h2>
+<div id="feedbackDisplay">
+<p>No feedback submitted yet.</p>
+</div>
+</body>
+</html>
